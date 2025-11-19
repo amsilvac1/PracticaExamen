@@ -1,0 +1,73 @@
+body {
+  background-color: white;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section {
+  width: 50%;
+  height: 100%;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #dbdbdb;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  padding: 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  padding: 80px;
+  gap: 20px;
+}
+
+.texto1,
+.texto2 {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.texto3 {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.texto4 > input {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #ddd6d6;
+  background-color: white;
+  padding: 10px;
+  border-radius: 30px;
+  width: 100%;
+}
+
+#id_check,
+#id_messege,
+#texto5,
+#texto6 {
+  display: inline;
+}
+
+button {
+  margin: 30px auto;
+  background-color: #ff19e0;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 50px;
+  width: fit-content;
+}
+
+u {
+  color: #00aef3;
+}
